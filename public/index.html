@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dhaka International Music Academy Banani</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+                <div class="brand-icon"><i class="fas fa-music"></i></div>
+                <div class="brand-text">
+                    <span class="brand-name">DIMA</span>
+                    <span class="brand-sub">Banani</span>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#admission">Admission</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#noticeboard">Notice</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certifications">Certificates</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+                <div class="nav-buttons d-flex gap-2">
+                    <button class="btn btn-outline-light btn-sm px-3" onclick="showPage('login')">Login</button>
+                    <button class="btn btn-glow btn-sm px-3" onclick="showPage('register')">Register</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PAGE OVERLAY SYSTEM -->
+    <div id="pageOverlay" class="page-overlay" onclick="closeOverlay(event)">
+        <div class="overlay-container" id="overlayContainer"></div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="floating-notes">
+            <span>♪</span><span>♫</span><span>♬</span><span>♩</span><span>♭</span><span>♮</span>
+        </div>
+        <div class="container hero-content">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <div class="hero-badge mb-3"><i class="fas fa-star me-2"></i>Bangladesh's Premier Music Academy
+                    </div>
+                    <h1 class="hero-title">Unlock Your <span class="text-gradient">Musical</span> Journey</h1>
+                    <p class="hero-subtitle">Discover world-class music education at Dhaka International Music Academy
+                        Banani. From classical to contemporary — your passion, our expertise.</p>
+
+                    <div class="d-flex gap-3 flex-wrap">
+                        <button class="btn btn-hero-primary" onclick="showPage('register')"><i
+                                class="fas fa-music me-2"></i>Start Learning</button>
+                        <button class="btn btn-hero-outline"
+                            onclick="document.getElementById('courses').scrollIntoView({behavior:'smooth'})"><i
+                                class="fas fa-play me-2"></i>View Courses</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 d-none d-lg-block">
+                    <div class="hero-visual">
+                        <div class="hero-circle-1"></div>
+                        <div class="hero-circle-2"></div>
+                        <div class="hero-card card-1"><i class="fas fa-guitar"></i><span>Guitar</span></div>
+                        <div class="hero-card card-2"><span style="font-size:28px">🎹</span><span>Piano</span></div>
+                        <div class="hero-card card-3"><i class="fas fa-microphone"></i><span>Vocals</span></div>
+                        <div class="hero-card card-4"><span style="font-size:28px">🎻</span><span>Violin</span></div>
+                        <div class="hero-center-icon"><i class="fas fa-music"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-hint"><i class="fas fa-chevron-down"></i></div>
+    </section>
+
+    <!-- ANNOUNCEMENT TICKER -->
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <span class="ticker-item"><i class="fas fa-bullhorn me-2"></i> New Batch Starting May 2025 — Register
+                Now!</span>
+            <span class="ticker-item"><i class="fas fa-trophy me-2"></i> DIMA Students Win National Music Olympiad
+                2024</span>
+            <span class="ticker-item"><i class="fas fa-star me-2"></i> Free Trial Class for New Students — Limited
+                Seats</span>
+            <span class="ticker-item"><i class="fas fa-calendar me-2"></i> Annual Music Festival — July 15, 2025 at
+                Banani Club</span>
+            <span class="ticker-item"><i class="fas fa-percent me-2"></i> 20% Scholarship for Meritorious
+                Students</span>
+            <span class="ticker-item"><i class="fas fa-bullhorn me-2"></i> New Batch Starting May 2025 — Register
+                Now!</span>
+            <span class="ticker-item"><i class="fas fa-trophy me-2"></i> DIMA Students Win National Music Olympiad
+                2024</span>
+            <span class="ticker-item"><i class="fas fa-star me-2"></i> Free Trial Class for New Students — Limited
+                Seats</span>
+        </div>
+    </div>
+
+    <!-- COURSES SECTION -->
+    <section id="courses" class="section-courses py-5">
+        <div class="container py-4">
+            <div class="section-header text-center mb-5">
+                <span class="section-badge">Our Programs</span>
+                <h2 class="section-title">Explore <span class="text-gradient">Courses</span></h2>
+                <p class="section-subtitle">From beginner to maestro — we have a course for every passion</p>
+            </div>
+            <div class="row g-4" id="coursesGrid">
+                <!-- Loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ADMISSION SECTION -->
+    <section id="admission" class="section-admission py-5">
+        <div class="container py-4">
+            <div class="section-header text-center mb-5">
+                <span class="section-badge">Join Us</span>
+                <h2 class="section-title">Admission <span class="text-gradient">Process</span></h2>
+                <p class="section-subtitle">Simple steps to begin your musical journey</p>
+            </div>
+            <div class="row g-4 mb-5">
+                <div class="col-md-3 col-6">
+                    <div class="step-card">
+                        <div class="step-number">01</div>
+                        <div class="step-icon"><i class="fas fa-user-plus"></i></div>
+                        <h5>Register</h5>
+                        <p>Create your account and fill the admission form</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="step-card">
+                        <div class="step-number">02</div>
+                        <div class="step-icon"><i class="fas fa-music"></i></div>
+                        <h5>Choose Course</h5>
+                        <p>Browse and select your preferred course</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="step-card">
+                        <div class="step-number">03</div>
+                        <div class="step-icon"><i class="fas fa-credit-card"></i></div>
+                        <h5>Pay Online</h5>
+                        <p>Secure payment via bKash, Nagad or card</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="step-card">
+                        <div class="step-number">04</div>
+                        <div class="step-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <h5>Start Learning</h5>
+                        <p>Get your schedule and begin classes</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <button class="btn btn-apply" onclick="showAdmissionForm()">
+                    <i class="fas fa-edit me-2"></i>Apply for Admission
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- NOTICE BOARD -->
+    <section id="noticeboard" class="section-notice py-5">
+        <div class="container py-4">
+            <div class="section-header text-center mb-5">
+                <span class="section-badge">Updates</span>
+                <h2 class="section-title">Notice <span class="text-gradient">Board</span></h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-8">
+                    <div class="notice-list" id="noticeList">
+                        <!-- Loaded dynamically -->
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="notice-sidebar">
+                        <div class="upcoming-events mb-4">
+                            <h5 class="sidebar-title"><i class="fas fa-calendar-alt me-2"></i>Upcoming Events</h5>
+                            <div class="event-mini">
+                                <div class="event-dot" style="background:#f093fb"></div>
+                                <div><strong>May 1</strong> — New Batch Orientation</div>
+                            </div>
+                            <div class="event-mini">
+                                <div class="event-dot" style="background:#4facfe"></div>
+                                <div><strong>Apr 20-25</strong> — Mid-Term Evaluations</div>
+                            </div>
+                            <div class="event-mini">
+                                <div class="event-dot" style="background:#43e97b"></div>
+                                <div><strong>Apr 30</strong> — Admission Deadline</div>
+                            </div>
+                            <div class="event-mini">
+                                <div class="event-dot" style="background:#fa709a"></div>
+                                <div><strong>Jul 15</strong> — Annual Music Festival</div>
+                            </div>
+                        </div>
+                        <div class="quick-links">
+                            <h5 class="sidebar-title"><i class="fas fa-link me-2"></i>Quick Links</h5>
+                            <a href="#" class="quick-link-item" onclick="showDashboard()"><i
+                                    class="fas fa-tachometer-alt me-2"></i>Student Dashboard</a>
+                            <a href="#" class="quick-link-item" onclick="showAdmissionForm()"><i
+                                    class="fas fa-file-alt me-2"></i>Apply Now</a>
+                            <a href="#" class="quick-link-item" onclick="showPayment()"><i
+                                    class="fas fa-credit-card me-2"></i>Pay Fees</a>
+                            <a href="#" class="quick-link-item" onclick="showCertificates()"><i
+                                    class="fas fa-certificate me-2"></i>Certificates</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS SECTION -->
+    <section id="certifications" class="section-cert py-5">
+        <div class="container py-4">
+            <div class="section-header text-center mb-5">
+                <span class="section-badge">Recognition</span>
+                <h2 class="section-title">Our <span class="text-gradient">Certifications</span></h2>
+                <p class="section-subtitle">Nationally and internationally recognized certificates</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-4 col-md-6">
+                    <div class="cert-card" onclick="showCertificates()">
+                        <div class="cert-preview completion">
+                            <div class="cert-inner">
+                                <i class="fas fa-music cert-big-icon"></i>
+                                <div class="cert-lines">
+                                    <div class="cert-line"></div>
+                                    <div class="cert-line short"></div>
+                                    <div class="cert-line medium"></div>
+                                </div>
+                                <div class="cert-seal"><i class="fas fa-award"></i></div>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h5>Course Completion</h5>
+                            <p>Awarded upon successful completion of any DIMA course</p>
+                            <span class="cert-badge">DIMA Certified</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="cert-card" onclick="showCertificates()">
+                        <div class="cert-preview merit">
+                            <div class="cert-inner">
+                                <i class="fas fa-trophy cert-big-icon"></i>
+                                <div class="cert-lines">
+                                    <div class="cert-line"></div>
+                                    <div class="cert-line short"></div>
+                                    <div class="cert-line medium"></div>
+                                </div>
+                                <div class="cert-seal"><i class="fas fa-star"></i></div>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h5>Merit Certificate</h5>
+                            <p>For students achieving distinction in evaluations</p>
+                            <span class="cert-badge merit-badge">With Distinction</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="cert-card" onclick="showCertificates()">
+                        <div class="cert-preview performance">
+                            <div class="cert-inner">
+                                <i class="fas fa-microphone-alt cert-big-icon"></i>
+                                <div class="cert-lines">
+                                    <div class="cert-line"></div>
+                                    <div class="cert-line short"></div>
+                                    <div class="cert-line medium"></div>
+                                </div>
+                                <div class="cert-seal"><i class="fas fa-medal"></i></div>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h5>Performance Certificate</h5>
+                            <p>Recognition for outstanding stage performances</p>
+                            <span class="cert-badge perf-badge">Stage Performer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INSTRUCTORS -->
+    <section class="section-instructors py-5">
+        <div class="container py-4">
+            <div class="section-header text-center mb-5">
+                <span class="section-badge">Faculty</span>
+                <h2 class="section-title">Meet Our <span class="text-gradient">Instructors</span></h2>
+            </div>
+            <div class="row g-4" id="instructorsGrid">
+                <!-- Loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section-contact py-5">
+        <div class="container py-4">
+            <div class="row g-5">
+                <div class="col-lg-5">
+                    <span class="section-badge">Get in Touch</span>
+                    <h2 class="section-title mt-2">Contact <span class="text-gradient">Us</span></h2>
+                    <p class="section-subtitle mb-4">We're here to help with any questions about our programs.</p>
+                    <div class="contact-info-list">
+                        <div class="contact-info-item">
+                            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div><strong>Address</strong><br>House 42, Road 11, Banani, Dhaka 1213</div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="ci-icon"><i class="fas fa-phone"></i></div>
+                            <div><strong>Phone</strong><br>+880 1700-000000</div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+                            <div><strong>Email</strong><br>info@dimabanani.edu.bd</div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="ci-icon"><i class="fas fa-clock"></i></div>
+                            <div><strong>Hours</strong><br>Sat–Thu: 9 AM – 9 PM</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="contact-form-card">
+                        <h4 class="mb-4">Send us a Message</h4>
+                        <div class="row g-3">
+                            <div class="col-md-6"><input type="text" class="form-control custom-input"
+                                    placeholder="Your Name" id="contactName" /></div>
+                            <div class="col-md-6"><input type="email" class="form-control custom-input"
+                                    placeholder="Email Address" id="contactEmail" /></div>
+                            <div class="col-12"><input type="text" class="form-control custom-input"
+                                    placeholder="Subject" id="contactSubject" /></div>
+                            <div class="col-12"><textarea class="form-control custom-input" rows="4"
+                                    placeholder="Your Message..." id="contactMessage"></textarea></div>
+                            <div class="col-12"><button class="btn btn-submit w-100"
+                                    onclick="submitContact()">Send Message <i class="fas fa-paper-plane ms-2"></i></button></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row g-4 py-5">
+                <div class="col-lg-4">
+                    <div class="footer-brand d-flex align-items-center gap-2 mb-3">
+                        <div class="brand-icon"><i class="fas fa-music"></i></div>
+                        <div class="brand-text"><span class="brand-name">DIMA</span><span
+                                class="brand-sub">Banani</span></div>
+                    </div>
+                    <p class="footer-desc">Dhaka International Music Academy Banani — nurturing musical talent since
+                        2010.</p>
+                    <div class="social-links mt-3">
+                        <a href="#" class="social-btn fb"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-btn ig"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-btn yt"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-btn tw"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h6 class="footer-heading">Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#courses">Courses</a></li>
+                        <li><a href="#admission">Admission</a></li>
+                        <li><a href="#noticeboard">Notice Board</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h6 class="footer-heading">Student</h6>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="showLogin()">Student Login</a></li>
+                        <li><a href="#" onclick="showDashboard()">Dashboard</a></li>
+                        <li><a href="#" onclick="showCertificates()">Certificates</a></li>
+                        <li><a href="#" onclick="showPayment()">Pay Fees</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <h6 class="footer-heading">Newsletter</h6>
+                    <p class="footer-desc">Get updates on new courses, events and scholarships.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" class="form-control custom-input mb-2" id="newsletterEmail" />
+                        <button class="btn btn-newsletter w-100"
+                            onclick="subscribeNewsletter()">Subscribe <i
+                                class="fas fa-arrow-right ms-2"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Dhaka International Music Academy Banani. All Rights Reserved. | Designed with ♪ in Dhaka</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CHAT FAB -->
+    <button class="chat-fab" onclick="showChat()" id="chatFab">
+        <i class="fas fa-comments"></i>
+        <span class="chat-badge">3</span>
+    </button>
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- TOAST -->
+    <div id="toast" class="toast-msg"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
